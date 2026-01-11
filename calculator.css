@@ -1,4 +1,4 @@
-body {
+/* body {
         background-color: lightgrey;
         text-align: center;
         font-family: Arial, sans-serif;
@@ -49,4 +49,111 @@ body {
         box-shadow: 4px 4px 10px grey;
         margin-top: 20px;
         color: aqua;
-      }
+      } */
+
+
+
+      /* Page */
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+/* Calculator container */
+div {
+  background: #1e1e2f;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+  width: max-content;
+  color: white;
+}
+
+/* Display */
+#display {
+  background: #ffffff;
+  color: #333;
+  padding: 15px;
+  font-size: 28px;
+  text-align: right;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  min-height: 40px;
+  box-shadow: inset 0 3px 6px rgba(0,0,0,0.15);
+}
+
+/* Buttons */
+button {
+  background: #2d2d44;
+  border: none;
+  color: white;
+  padding: 16px 22px;
+  font-size: 18px;
+  margin: 8px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.3);
+}
+
+/* Hover & active effects */
+button:hover {
+  background: #3f3f5f;
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: translateY(0);
+  box-shadow: 0 3px 6px rgba(0,0,0,0.3);
+}
+
+/* Equals button */
+#equals {
+  background: linear-gradient(135deg, #ff9500, #ff5f00);
+  color: white;
+  font-weight: bold;
+}
+
+#equals:hover {
+  opacity: 0.9;
+}
+
+/* Title / Brand */
+a {
+  display: block;
+  margin-bottom: 15px;
+  font-size: 32px;
+  font-weight: bold;
+  text-decoration: none;
+  color: #ffcc70;
+  text-align: center;
+  font-family: "Georgia", serif;
+}
+/* Center everything */
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Heading */
+.title {
+  font-size: 36px;
+  font-weight: bold;
+  color: #ffcc70;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+/* Calculator stays the same */
+.calculator {
+  background: #1e1e2f;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+}

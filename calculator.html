@@ -5,9 +5,10 @@
     <link rel="styleSheet" href="calculator.css">
   </head>
   <body>
-    <a>CALCULATOR</a>
-    <div>
-    <div id="display"> </div>
+  <div class="wrapper">
+    <h1 class="title">CALCULATOR</h1>
+    <div class="calculator">
+    <div id="display">0</div>
     <p>
       <button onclick="updateCalculation('1')">1</button>
       <button onclick="updateCalculation('2')">2</button>
@@ -36,7 +37,7 @@
       <button onclick="clearCalculation()">Clear</button>
     </p>
     </div>
-
+ </div>
     <script>
       let calculation = '';
       
